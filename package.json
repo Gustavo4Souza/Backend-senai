@@ -1,0 +1,19 @@
+{
+  "name": "y",
+  "version": "1.0.0",
+  "description": "Essa é a primeira API desenvolvida com Node",
+  "repository": {
+    "type": "git",
+    "url": "y"
+  },
+  "license": "ISC",
+  "author": "Guilhermo Silveira",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "y"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
